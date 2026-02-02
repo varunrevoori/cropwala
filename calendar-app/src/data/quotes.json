@@ -1,0 +1,13 @@
+{
+  "quotes": [
+    "Today is a new beginning!",
+    "You are stronger than you think!",
+    "Small steps every day count!",
+    "Smile, it looks good on you!",
+    "Keep learning, keep growing!"
+  ],
+  "holidays": {
+    "01-01": "New Year: Start fresh!",
+    "12-25": "Christmas: Celebrate joy!"
+  }
+}
